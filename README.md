@@ -29,6 +29,10 @@ interpretación de los datos y la identificación de patrones.
 - Visualización de información.
 - Desarrollo de aplicaciones interactivas.
 
+## Aplicación interactiva
+
+[Ver aplicación en línea](https://leonardo-vehicle-analysis.streamlit.app/)
+
 ## Ejecución de la aplicación
 Instalar las dependencias y ejecutar la aplicación:
 
